@@ -1,0 +1,17 @@
+HardwareDebug/
+*.abs
+*.mot
+*.map
+*.x
+*.udm
+*.ud
+*.obj
+*.d
+*.p
+*.pp
+*.src
+*.lst
+*.prn
+*.asm
+*.tmp
+*.log
